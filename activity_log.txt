@@ -1,0 +1,2 @@
+[2026-02-24 14:09:33] API ERROR: 400 - {'status': 'error', 'message': "Zone 'IN-KA' does not exist."}
+[2026-02-24 14:20:06] SUCCESS: 30 gCO2/kWh
